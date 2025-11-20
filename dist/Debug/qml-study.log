@@ -1,0 +1,7 @@
+2025-11-19T11:14:24.630 INFO | Starting qml-study ""
+2025-11-19T11:14:25.211 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:116:17: QML ColumnLayout: Detected anchors on an item that is managed by a layout. This is undefined behavior; use Layout.alignment instead.
+2025-11-19T11:14:25.212 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:149:17: QML RowLayout: Detected anchors on an item that is managed by a layout. This is undefined behavior; use Layout.alignment instead.
+2025-11-19T11:14:29.203 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:81: TypeError: Cannot read property 'volume' of null
+2025-11-19T11:14:29.203 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:73: TypeError: Cannot read property 'volume' of null
+2025-11-19T11:14:29.204 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:64: TypeError: Cannot read property 'userName' of null
+2025-11-19T11:14:29.204 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:13: TypeError: Cannot read property 'userName' of null

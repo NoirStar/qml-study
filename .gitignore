@@ -1,0 +1,19 @@
+# Build artifacts
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+Makefile
+*.pro.user
+*.user
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.qmldir
+
+# Qt Creator
+.qtc_clangd/
+CMakeLists.txt.user

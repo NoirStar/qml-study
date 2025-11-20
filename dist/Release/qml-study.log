@@ -1,0 +1,134 @@
+2025-11-19T08:52:19.801 INFO | Starting qml-study ""
+2025-11-19T08:52:19.815 WARN | QQmlApplicationEngine failed to load component
+2025-11-19T08:52:19.815 WARN | qrc:/qt/qml/LayoutPlayground/Main.qml: No such file or directory
+2025-11-19T08:52:19.815 CRITICAL | Engine did not create any root objects. Check qml-study.log for Qt warnings.
+2025-11-19T08:58:37.527 INFO | Starting qml-study ""
+2025-11-19T08:58:37.700 WARN | QQmlApplicationEngine failed to load component
+2025-11-19T08:58:37.700 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:102:13: Tab is not a type
+2025-11-19T08:58:37.700 CRITICAL | Engine did not create any root objects. Check qml-study.log for Qt warnings.
+2025-11-19T09:01:07.435 INFO | Starting qml-study ""
+2025-11-19T09:01:07.488 DEBUG | Found metadata in lib H:/dev/qml-study/dist/Release/qml/QtQuick/qtquick2plugin.dll, metadata=
+{
+    "IID": "org.qt-project.Qt.QQmlExtensionInterface/1.0",
+    "archlevel": 0,
+    "className": "QtQuick2Plugin",
+    "debug": false,
+    "uri": [
+        "QtQuick"
+    ],
+    "version": 395776
+}
+
+
+2025-11-19T09:01:07.493 DEBUG | "H:/dev/qml-study/dist/Release/qml/QtQuick/qtquick2plugin.dll" loaded library
+2025-11-19T09:01:07.513 DEBUG | Found metadata in lib H:/dev/qml-study/dist/Release/qml/QtQuick/Controls/qtquickcontrols2plugin.dll, metadata=
+{
+    "IID": "org.qt-project.Qt.QQmlExtensionInterface/1.0",
+    "archlevel": 0,
+    "className": "QtQuickControls2Plugin",
+    "debug": false,
+    "uri": [
+        "QtQuick.Controls"
+    ],
+    "version": 395776
+}
+
+
+2025-11-19T09:01:07.516 DEBUG | "H:/dev/qml-study/dist/Release/qml/QtQuick/Controls/qtquickcontrols2plugin.dll" loaded library
+2025-11-19T09:01:07.527 DEBUG | Found metadata in lib H:/dev/qml-study/dist/Release/qml/QtQuick/Controls/Windows/qtquickcontrols2windowsstyleplugin.dll, metadata=
+{
+    "IID": "org.qt-project.Qt.QQmlExtensionInterface/1.0",
+    "archlevel": 0,
+    "className": "QtQuickControls2WindowsStylePlugin",
+    "debug": false,
+    "uri": [
+        "QtQuick.Controls.Windows"
+    ],
+    "version": 395776
+}
+
+
+2025-11-19T09:01:07.528 DEBUG | "H:/dev/qml-study/dist/Release/qml/QtQuick/Controls/Windows/qtquickcontrols2windowsstyleplugin.dll" loaded library
+2025-11-19T09:01:07.540 DEBUG | Found metadata in lib H:/dev/qml-study/dist/Release/qml/QtQuick/Controls/Basic/qtquickcontrols2basicstyleplugin.dll, metadata=
+{
+    "IID": "org.qt-project.Qt.QQmlExtensionInterface/1.0",
+    "archlevel": 0,
+    "className": "QtQuickControls2BasicStylePlugin",
+    "debug": false,
+    "uri": [
+        "QtQuick.Controls.Basic"
+    ],
+    "version": 395776
+}
+
+
+2025-11-19T09:01:07.542 DEBUG | "H:/dev/qml-study/dist/Release/qml/QtQuick/Controls/Basic/qtquickcontrols2basicstyleplugin.dll" loaded library
+2025-11-19T09:01:07.553 DEBUG | Found metadata in lib H:/dev/qml-study/dist/Release/qml/QtQuick/Controls/Fusion/qtquickcontrols2fusionstyleplugin.dll, metadata=
+{
+    "IID": "org.qt-project.Qt.QQmlExtensionInterface/1.0",
+    "archlevel": 0,
+    "className": "QtQuickControls2FusionStylePlugin",
+    "debug": false,
+    "uri": [
+        "QtQuick.Controls.Fusion"
+    ],
+    "version": 395776
+}
+
+
+2025-11-19T09:01:07.555 DEBUG | "H:/dev/qml-study/dist/Release/qml/QtQuick/Controls/Fusion/qtquickcontrols2fusionstyleplugin.dll" loaded library
+2025-11-19T09:01:07.565 DEBUG | Found metadata in lib H:/dev/qml-study/dist/Release/qml/QtQuick/Layouts/qquicklayoutsplugin.dll, metadata=
+{
+    "IID": "org.qt-project.Qt.QQmlEngineExtensionInterface",
+    "archlevel": 0,
+    "className": "QtQuickLayoutsPlugin",
+    "debug": false,
+    "uri": [
+        "QtQuick.Layouts"
+    ],
+    "version": 395776
+}
+
+
+2025-11-19T09:01:07.567 DEBUG | "H:/dev/qml-study/dist/Release/qml/QtQuick/Layouts/qquicklayoutsplugin.dll" loaded library
+2025-11-19T09:01:07.578 DEBUG | Found metadata in lib H:/dev/qml-study/dist/Release/qml/QtQuick/Templates/qtquicktemplates2plugin.dll, metadata=
+{
+    "IID": "org.qt-project.Qt.QQmlExtensionInterface/1.0",
+    "archlevel": 0,
+    "className": "QtQuickTemplates2Plugin",
+    "debug": false,
+    "uri": [
+        "QtQuick.Templates"
+    ],
+    "version": 395776
+}
+
+
+2025-11-19T09:01:07.579 DEBUG | "H:/dev/qml-study/dist/Release/qml/QtQuick/Templates/qtquicktemplates2plugin.dll" loaded library
+2025-11-19T09:01:07.587 WARN | QQmlApplicationEngine failed to load component
+2025-11-19T09:01:07.587 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:94:9: TabView is not a type
+2025-11-19T09:01:07.587 CRITICAL | Engine did not create any root objects. Check qml-study.log for Qt warnings.
+2025-11-19T09:39:00.916 INFO | Starting qml-study ""
+2025-11-19T09:39:01.127 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:197:25: QML QQuickRectangle: The current style does not support customization of this control (property: "background" item: QQuickRectangle(0x24617a5f310, parent=0x0, geometry=0,0 0x0)). Please customize a non-native style (such as Basic, Fusion, Material, etc). For more information, see: https://doc.qt.io/qt-6/qtquickcontrols2-customize.html#customization-reference
+2025-11-19T09:39:01.129 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:49:25: QML QQuickRectangle: The current style does not support customization of this control (property: "background" item: QQuickRectangle(0x24617a5f690, parent=0x0, geometry=0,0 0x0)). Please customize a non-native style (such as Basic, Fusion, Material, etc). For more information, see: https://doc.qt.io/qt-6/qtquickcontrols2-customize.html#customization-reference
+2025-11-19T09:39:01.140 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:182:45: QML QQuickRectangle: The current style does not support customization of this control (property: "background" item: QQuickRectangle(0x24617a603b0, parent=0x0, geometry=0,0 0x0)). Please customize a non-native style (such as Basic, Fusion, Material, etc). For more information, see: https://doc.qt.io/qt-6/qtquickcontrols2-customize.html#customization-reference
+2025-11-19T09:39:01.141 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:182:45: QML QQuickRectangle: The current style does not support customization of this control (property: "background" item: QQuickRectangle(0x24617a5e5f0, parent=0x0, geometry=0,0 0x0)). Please customize a non-native style (such as Basic, Fusion, Material, etc). For more information, see: https://doc.qt.io/qt-6/qtquickcontrols2-customize.html#customization-reference
+2025-11-19T09:39:01.142 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:182:45: QML QQuickRectangle: The current style does not support customization of this control (property: "background" item: QQuickRectangle(0x24617a5eeb0, parent=0x0, geometry=0,0 0x0)). Please customize a non-native style (such as Basic, Fusion, Material, etc). For more information, see: https://doc.qt.io/qt-6/qtquickcontrols2-customize.html#customization-reference
+2025-11-19T09:39:01.142 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:182:45: QML QQuickRectangle: The current style does not support customization of this control (property: "background" item: QQuickRectangle(0x24617a5e7b0, parent=0x0, geometry=0,0 0x0)). Please customize a non-native style (such as Basic, Fusion, Material, etc). For more information, see: https://doc.qt.io/qt-6/qtquickcontrols2-customize.html#customization-reference
+2025-11-19T09:39:01.143 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:182:45: QML QQuickRectangle: The current style does not support customization of this control (property: "background" item: QQuickRectangle(0x24617a5e890, parent=0x0, geometry=0,0 0x0)). Please customize a non-native style (such as Basic, Fusion, Material, etc). For more information, see: https://doc.qt.io/qt-6/qtquickcontrols2-customize.html#customization-reference
+2025-11-19T09:39:01.143 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:182:45: QML QQuickRectangle: The current style does not support customization of this control (property: "background" item: QQuickRectangle(0x24617a5ef90, parent=0x0, geometry=0,0 0x0)). Please customize a non-native style (such as Basic, Fusion, Material, etc). For more information, see: https://doc.qt.io/qt-6/qtquickcontrols2-customize.html#customization-reference
+2025-11-19T09:39:01.144 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:182:45: QML QQuickRectangle: The current style does not support customization of this control (property: "background" item: QQuickRectangle(0x24617a5f930, parent=0x0, geometry=0,0 0x0)). Please customize a non-native style (such as Basic, Fusion, Material, etc). For more information, see: https://doc.qt.io/qt-6/qtquickcontrols2-customize.html#customization-reference
+2025-11-19T09:39:01.144 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:182:45: QML QQuickRectangle: The current style does not support customization of this control (property: "background" item: QQuickRectangle(0x24617a5fd90, parent=0x0, geometry=0,0 0x0)). Please customize a non-native style (such as Basic, Fusion, Material, etc). For more information, see: https://doc.qt.io/qt-6/qtquickcontrols2-customize.html#customization-reference
+2025-11-19T09:39:01.145 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:182:45: QML QQuickRectangle: The current style does not support customization of this control (property: "background" item: QQuickRectangle(0x24617a5e970, parent=0x0, geometry=0,0 0x0)). Please customize a non-native style (such as Basic, Fusion, Material, etc). For more information, see: https://doc.qt.io/qt-6/qtquickcontrols2-customize.html#customization-reference
+2025-11-19T09:39:01.145 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:159:41: QML QQuickRectangle: The current style does not support customization of this control (property: "background" item: QQuickRectangle(0x24617a602d0, parent=0x0, geometry=0,0 0x0)). Please customize a non-native style (such as Basic, Fusion, Material, etc). For more information, see: https://doc.qt.io/qt-6/qtquickcontrols2-customize.html#customization-reference
+2025-11-19T09:39:01.146 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:159:41: QML QQuickRectangle: The current style does not support customization of this control (property: "background" item: QQuickRectangle(0x24617a5f230, parent=0x0, geometry=0,0 0x0)). Please customize a non-native style (such as Basic, Fusion, Material, etc). For more information, see: https://doc.qt.io/qt-6/qtquickcontrols2-customize.html#customization-reference
+2025-11-19T09:39:01.146 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:159:41: QML QQuickRectangle: The current style does not support customization of this control (property: "background" item: QQuickRectangle(0x24617a5eb30, parent=0x0, geometry=0,0 0x0)). Please customize a non-native style (such as Basic, Fusion, Material, etc). For more information, see: https://doc.qt.io/qt-6/qtquickcontrols2-customize.html#customization-reference
+2025-11-19T09:39:01.147 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:132:41: QML QQuickRectangle: The current style does not support customization of this control (property: "background" item: QQuickRectangle(0x24617b1b0d0, parent=0x0, geometry=0,0 0x0)). Please customize a non-native style (such as Basic, Fusion, Material, etc). For more information, see: https://doc.qt.io/qt-6/qtquickcontrols2-customize.html#customization-reference
+2025-11-19T09:39:01.147 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:132:41: QML QQuickRectangle: The current style does not support customization of this control (property: "background" item: QQuickRectangle(0x24617b1a9d0, parent=0x0, geometry=0,0 0x0)). Please customize a non-native style (such as Basic, Fusion, Material, etc). For more information, see: https://doc.qt.io/qt-6/qtquickcontrols2-customize.html#customization-reference
+2025-11-19T09:39:01.148 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:132:41: QML QQuickRectangle: The current style does not support customization of this control (property: "background" item: QQuickRectangle(0x24617b1a570, parent=0x0, geometry=0,0 0x0)). Please customize a non-native style (such as Basic, Fusion, Material, etc). For more information, see: https://doc.qt.io/qt-6/qtquickcontrols2-customize.html#customization-reference
+2025-11-19T09:39:01.150 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:116:17: QML ColumnLayout: Detected anchors on an item that is managed by a layout. This is undefined behavior; use Layout.alignment instead.
+2025-11-19T09:39:01.150 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:149:17: QML RowLayout: Detected anchors on an item that is managed by a layout. This is undefined behavior; use Layout.alignment instead.
+2025-11-19T09:39:39.590 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:81: TypeError: Cannot read property 'volume' of null
+2025-11-19T09:39:39.590 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:73: TypeError: Cannot read property 'volume' of null
+2025-11-19T09:39:39.590 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:64: TypeError: Cannot read property 'userName' of null
+2025-11-19T09:39:39.590 WARN | qrc:/qt/qml/LayoutPlayground/qml/Main.qml:13: TypeError: Cannot read property 'userName' of null
