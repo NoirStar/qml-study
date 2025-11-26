@@ -62,7 +62,8 @@ int main(int argc, char *argv[]) {
     QGuiApplication app(argc, argv);
 
     // 첫 QML이 로드되기 전에 Quick Controls 스타일을 강제로 지정한다.
-    QQuickStyle::setStyle(QStringLiteral("Basic"));
+    // 사용 가능: "Basic", "Fusion", "Material", "Universal", "Imagine", "FluentWinUI3" (Qt 6.8+)
+    QQuickStyle::setStyle(QStringLiteral("FluentWinUI3"));
 
     // Qt 로그를 qml-study.log 파일로 보낸다. 런타임 이슈를 추적하기 위함.
     setupLogging();

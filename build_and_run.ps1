@@ -4,14 +4,15 @@ param(
     [string]$Config = "Debug",
     [switch]$Reconfigure,
     [switch]$SkipRun,
-    [switch]$VerboseQt
+    [switch]$VerboseQt,
+    [switch]$UseNinja          # Ninja 사용 시 더 빠른 증분 빌드
 )
 
 $ErrorActionPreference = "Stop"
 
 $root = $PSScriptRoot
-$buildDir = Join-Path $root "build"
-$generator = "Visual Studio 17 2022"
+$buildDir = if ($UseNinja) { Join-Path $root "build-ninja" } else { Join-Path $root "build" }
+$generator = if ($UseNinja) { "Ninja Multi-Config" } else { "Visual Studio 17 2022" }
 $qtBin = Join-Path $QtDir "bin"
 $windeployqt = Join-Path $qtBin "windeployqt.exe"
 function Get-CMakePrefixArg {
@@ -60,13 +61,41 @@ if (-not (Test-Path $windeployqt)) {
     throw "windeployqt.exe was not found under '$qtBin'. Make sure Desktop Qt is installed."
 }
 
+# Ninja 사용 시 VS 개발자 환경 설정 필요
+if ($UseNinja) {
+    $vswhere = Join-Path ${env:ProgramFiles(x86)} "Microsoft Visual Studio/Installer/vswhere.exe"
+    if (Test-Path $vswhere) {
+        $vsPath = & $vswhere -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath
+        if ($vsPath) {
+            $vcvars = Join-Path $vsPath "VC/Auxiliary/Build/vcvars64.bat"
+            if ((Test-Path $vcvars) -and -not $env:VSCMD_VER) {
+                Write-Host "Setting up MSVC environment for Ninja..." -ForegroundColor Yellow
+                cmd /c "`"$vcvars`" && set" | ForEach-Object {
+                    if ($_ -match "^([^=]+)=(.*)$") {
+                        [System.Environment]::SetEnvironmentVariable($matches[1], $matches[2], "Process")
+                    }
+                }
+            }
+        }
+    }
+}
+
 if ($Reconfigure -or -not (Test-Path (Join-Path $buildDir "CMakeCache.txt"))) {
-    Invoke-Step "[1/4] Configuring CMake..." { cmake -S $root -B $buildDir -G $generator -A x64 (Get-CMakePrefixArg -Path $QtDir) }
+    if ($UseNinja) {
+        Invoke-Step "[1/4] Configuring CMake (Ninja)..." { cmake -S $root -B $buildDir -G $generator (Get-CMakePrefixArg -Path $QtDir) }
+    } else {
+        Invoke-Step "[1/4] Configuring CMake..." { cmake -S $root -B $buildDir -G $generator -A x64 (Get-CMakePrefixArg -Path $QtDir) }
+    }
 }
 
 Invoke-Step "[2/4] Building ($Config)..." { cmake --build $buildDir --config $Config }
 
-$exePath = Join-Path $buildDir (Join-Path $Config "qml-study.exe")
+# Ninja는 build 폴더 바로 아래, VS는 Config 서브폴더에 exe 생성
+$exePath = if ($UseNinja) { 
+    Join-Path $buildDir (Join-Path $Config "qml-study.exe") 
+} else { 
+    Join-Path $buildDir (Join-Path $Config "qml-study.exe") 
+}
 if (-not (Test-Path $exePath)) {
     throw "Executable not found at $exePath. Did the build succeed?"
 }
