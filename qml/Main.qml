@@ -5,7 +5,7 @@ import QtQuick.Layouts          // 레이아웃 시스템 (ColumnLayout, RowLayo
 Window {
     id: root                    // 이 컴포넌트의 고유 ID, 다른 곳에서 root.width 처럼 참조 가능
     width: 1080                 // 창의 너비 (픽셀)
-    height: 680                 // 창의 높이 (픽셀)
+    height: 780                 // 창의 높이 (픽셀) - Tips까지 보이도록 충분히 확보
     visible: true               // true여야 창이 화면에 표시됨
     title: "Layout Playground"  // 창 제목 표시줄에 나타나는 텍스트
     color: "#10141a"          // 창의 배경색 (16진수 RGB)
@@ -60,10 +60,21 @@ Window {
                 }
 
                 TextField {              // 텍스트 입력 필드
+                    id: nameField
                     Layout.fillWidth: true
                     placeholderText: "이름 입력"  // 비어있을 때 보이는 힌트 텍스트
-                    text: appState.userName      // C++에서 노출된 속성과 양방향 바인딩
-                    onTextChanged: appState.userName = text  // 텍스트 변경 시 실행되는 핸들러
+                    Component.onCompleted: text = appState.userName
+                    
+                    // IME 한글 입력 실시간 반영을 위한 폴링
+                    // displayText는 조합 중인 글자도 포함 (읽기 전용)
+                    Timer {
+                        interval: 50  // 50ms마다 체크
+                        running: nameField.activeFocus  // 포커스 있을 때만 동작
+                        repeat: true
+                        onTriggered: appState.userName = nameField.displayText
+                    }
+                    // 포커스 잃을 때 최종 text로 확정
+                    onEditingFinished: appState.userName = text
                 }
 
                 Slider {                 // 슬라이더 컨트롤
@@ -116,8 +127,9 @@ Window {
                 currentIndex: layoutTabs.currentIndex  // 현재 보여줄 자식의 인덱스 (0부터 시작)
 
                 ColumnLayout {       // 첫 번째 탭 (인덱스 0)
-                    anchors.fill: parent
-                    anchors.margins: 24
+                    Layout.fillWidth: true
+                    Layout.fillHeight: true
+                    Layout.margins: 24
                     spacing: 12
 
                     Label {
@@ -150,8 +162,9 @@ Window {
                 }
 
                 RowLayout {          // 두 번째 탭 (인덱스 1)
-                    anchors.fill: parent
-                    anchors.margins: 24
+                    Layout.fillWidth: true
+                    Layout.fillHeight: true
+                    Layout.margins: 24
                     spacing: 16
 
                     Repeater {
@@ -159,6 +172,7 @@ Window {
                         delegate: Frame {
                             Layout.fillWidth: true   // 가로 균등 분배
                             Layout.fillHeight: true  // 세로도 꽉 채움
+                            Layout.preferredWidth: 1 // 동일한 기준 너비 → 균등 분배!
                             background: Rectangle { color: "#2f3c54"; radius: 6 }
                             Label {
                                 anchors.centerIn: parent
@@ -170,6 +184,9 @@ Window {
                 }
 
                 Item {               // 세 번째 탭 (인덱스 2) - Item으로 감싸서 GridLayout 사용
+                    Layout.fillWidth: true
+                    Layout.fillHeight: true
+
                     GridLayout {     // 격자(그리드) 형태로 자식 배치
                         anchors.fill: parent
                         anchors.margins: 24
